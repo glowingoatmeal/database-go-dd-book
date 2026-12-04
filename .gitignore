@@ -56,3 +56,25 @@ database.csv
 
 /client/client
 /server/server
+
+# Secrets / private config
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+id_rsa*
+credentials*.json
+secrets*
+*.secret
+
+# Local tooling / agent config
+.claude/
+.cursor/
+
+# Runtime data & logs
+*.log
+*.db
+data/
+server/segment_*
